@@ -1,1 +1,0 @@
-* [SysOps Engineer](https://github.com/bluekiri/Offers/wiki/SysOps-Engineer)
