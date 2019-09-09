@@ -32,3 +32,5 @@ As a Bluekiri Technical Architect, you directly help clients transform their bus
 * Excellent written and verbal interpersonal skills for coordinating across teams.
 * An aim to learn and master new technologies and techniques
 * Microsoft Technical Certifications
+## How do I apply for this job?
+Just complete [this form](https://forms.gle/LMpnyrdwk5GfA9az6) and submit it :) Remember to comment in the "Dream job" question this offer: Technical Architect
