@@ -16,7 +16,7 @@ As a Bluekiri Technical Architect, you directly help clients transform their bus
 * Voice of Customer to share insights and best practices, connect with Engineering team to remove key blockers
 * You will eventually become .net Platform evangelist with customers, partners and external communities
 * You assess the Customers' knowledge of .net platform and overall cloud readiness to support customers through a structured learning plan and ensure its delivery through partners
-### How we'll help you grow:
+### How we'll help you grow
 * You'll have access to all the technical and management training courses that will help you
 * You'll learn directly from guide developers in the field; our team leads love to mentor
 *Learn through ongoing training by the company in multiple technologies: network, databases, operating systems, clustering systems… (we spend more than 5% of our revenues in staff training every year).
