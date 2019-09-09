@@ -6,7 +6,7 @@ As a Bluekiri Technical Architect, you directly help clients transform their bus
 ### Your day in the role will include...
 * Understand customers' overall data estate, IT and business priorities and success measures to design implementation architectures and solutions (Microsoft and 3rd party solutions) 
 
-* Understand customers' overall data estate, IT and business priorities and success measures to design implementation architectures and solutions (Microsoft and 3rd party solutions) 
+* Function as senior Technical resource and guarantee the technical delivery of all work you and your team are directly involved in
 
 * Apply technical knowledge to consulting solutions that meet business and IT needs, create tech roadmaps, and ensure long term technical viability of new deployments, infusing key analytics and AI technologies where appropriate (e.g. .net, ML Server, SQL etc.)
 
@@ -25,7 +25,10 @@ As a Bluekiri Technical Architect, you directly help clients transform their bus
 
 ### Required Professional and Technical Expertise
 * 4+ years of success in consultative/complex technical and deployment projects (where necessary, managing various stakeholder relationships to get consensus on solution/projects) required
-* Strong knowledge of .NET web framework C#, MVC5, Web Api's, SQL.
+* Provide senior .NET level analysis, architecture, design and development skills
+* Candidate should possess a strong foundation in the Microsoft .NET stack
+* End-to-end knowledge of the web application space including web server configuration, tuning, proxies, and load balancing
+* An understanding of general system administration in Windows and Unix/Linux environments, database administration and tuning, and web server configuration, 3rd party services, and API configuration and integration
 * Proven track record of driving decisions collaboratively, resolving conflicts and ensuring follow through with exceptional verbal and written communication skills
 * Presentation skills with a high degree of comfort with both large and small audiences (Senior Executives, IT management and developers)
 ### Preferred Professional and Technical Expertise
