@@ -1,7 +1,7 @@
 # Introduction
 At Bluekiri, we’re helping to build a leading conversational-based technology company for business travel. Founder-led by Ovidio Andrés (Logitravel founder) and Chief Executive Officer, this company is on a mission to help their customers succeed by bringing ingenuity, simplicity, and automation to business travel. 
 
-Guided by our shared values, we thrive in an environment where collaboration and openness are valued. We believe that innovation is powered by perspective and that teamwork and respect for each other lead to superior results. We elevate each other and obsess about doing the right thing. Our associates serve with humility and a deep respect for their responsibility in helping our customers achieve their goals and realize their dreams. Together, we are on a quest to change banking for good.
+Guided by our shared values, we thrive in an environment where collaboration and openness are valued. We believe that innovation is powered by perspective and that teamwork and respect for each other lead to superior results. We elevate each other and obsess about doing the right thing. Our associates serve with humility and a deep respect for their responsibility in helping our customers achieve their goals and realize their dreams. Together, we are on a quest to change business travel for good.
 
 # Your Role and Responsibilities
 This role requires a broad range of skills and the ability to step into different roles depending on the and scope of the project. The primary responsibility is to design and help develop chatbots and business integrations for the business travel industry.
