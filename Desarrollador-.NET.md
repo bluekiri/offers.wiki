@@ -2,7 +2,7 @@ En [Bluekiri](https://bluekiri.com), estamos buscando desarrolladores .Net con t
 
 Si estás interesado en formar parte de un equipo técnico altamente cualificado y te gusta proponer e implementar soluciones de software, esta es tu oportunidad.
 ## Sobre Bluekiri y esta oportunidad
-Con base en Palma de Mallorca y una oficina remota en Uruguay, en Bluekiri diseñamos, gestionamos y desarrollamos soluciones multi Cloud, Big Data y web para los retos empresariales a los que nos enfrentamos en forma de servicios, infraestructura y próximamente, productos. Creemos en lo que denominamos PRASS: Performance, Reliability, Availability, Scalability and Security. Estas son las bases de todos los proyectos que desarrollamos.
+Con base en Palma de Mallorca y una oficina remota en Uruguay, en Bluekiri diseñamos, gestionamos y desarrollamos soluciones multi Cloud, Big Data y web para los retos empresariales a los que nos enfrentamos en forma de servicios, infraestructura y próximamente, productos. Creemos en lo que denominamos **PRASS**: Performance, Reliability, Availability, Scalability and Security. Estas son las bases de todos los proyectos que desarrollamos.
 
 Aunque formamos parte de un grupo empresarial como es [Logitravel Group](https://logitravelgroup.com), que cuenta con una de las agencias de viajes en línea (OTA) más grandes de España, tenemos el tamaño y la cultura de una startup tecnológica.
 
