@@ -1,4 +1,4 @@
-En Bluekiri, actualmente estamos buscando desarrolladores .Net con talento, para ayudar a expandir nuestra cartera de aplicaciones. El candidato ideal debe tener habilidades sólidas en desarrollo web, especializándose en servicios web ASP.NET y API REST. Al mismo tiempo, debería poder trabajar con bases de datos relacionales y no relacionales.
+En [Bluekiri](https://bluekiri.com), estamos buscando desarrolladores .Net con talento, para ayudar a expandir nuestro catálogo de aplicaciones. El candidato ideal debe tener habilidades sólidas en desarrollo web, especializándose en servicios web ASP.NET y API REST. Al mismo tiempo, debería poder trabajar con bases de datos relacionales y no relacionales.
 
 Si estás interesado en formar parte de un equipo técnico altamente cualificado y te gusta proponer e implementar soluciones de software, esta es tu oportunidad.
 ## Sobre Bluekiri y esta oportunidad
