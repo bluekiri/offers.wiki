@@ -39,7 +39,7 @@ Habilidades y experiencia
 * Bases de datos relacionales: SQL (SQLServer y / o PostgreSQL).
 * Comprender la inyección de dependencias.
 * Al menos 2 años de experiencia en desarrollo .Net.
-Deseable para perfiles más experimentados:
+### Deseable para perfiles más experimentados
 * Sigues patrones conocidos (por ejemplo, Domain Driven Design) y los estándares de la industria al escribir código.
 * Ingeniería, ingeniería técnica o grado en Informática o Telecomunicaciones / Máster / Doctorado.
 * Conocimientos y / o experiencia en ASP.NET Core.
