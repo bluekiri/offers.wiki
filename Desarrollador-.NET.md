@@ -68,6 +68,3 @@ Somos un grupo bien tratado, ¡con grandes beneficios! Si hay algo importante pa
 
 ## ¿Cómo aplico a esta oferta?
 Simplemente rellena [este formulario](https://forms.gle/LMpnyrdwk5GfA9az6) y envíanoslo :) Recuerda comentar en el apartado "Dream job" el nombre de esta oferta: Desarrollador .NET
-
-
-![](https://pbs.twimg.com/profile_banners/796715680678760448/1537182034/1500x500)
