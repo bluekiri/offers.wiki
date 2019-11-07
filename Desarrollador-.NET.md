@@ -39,8 +39,7 @@ Habilidades y experiencia
 * Bases de datos relacionales: SQL (SQLServer y / o PostgreSQL).
 * Comprender la inyección de dependencias.
 * Al menos 2 años de experiencia en desarrollo .Net.
-Deseable
-Para perfiles más experimentados:
+Deseable para perfiles más experimentados:
 * Sigues patrones conocidos (por ejemplo, Domain Driven Design) y los estándares de la industria al escribir código.
 * Ingeniería, ingeniería técnica o grado en Informática o Telecomunicaciones / Máster / Doctorado.
 * Conocimientos y / o experiencia en ASP.NET Core.
@@ -60,7 +59,7 @@ Somos un grupo bien tratado, ¡con grandes beneficios! Si hay algo importante pa
 * Ofertas de viajes con descuento con nuestros socios (vuelos, hoteles, parques acuáticos, ferries, cruceros, etc.).
 * Horario flexible + viernes cortos.
 * Te proporcionamos un ordenador estándar, pero permitimos también que traigas el tuyo (la compañía contribuirá con 300 euros para el coste del dispositivo).
-* Si estás interesado, te ayudamos a convertirte en un profesional certificado de Microsoft, Google, MongoDB, Python.
+* Si estás interesado, te ayudamos a convertirte en un profesional certificado de Microsoft, Google, MongoDB.
 * Oportunidades para asistir o hablar en conferencias globales.
 * Alentamos el desarrollo personal y profesional, por lo que nos complace pagar (casi) cualquier libro o curso de capacitación en el que estés interesado.
 * Opciones de comida con descuento (restaurante o catering) en nuestra oficina de Palma.
