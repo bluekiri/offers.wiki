@@ -7,7 +7,7 @@ Con base en Palma de Mallorca y una oficina remota en Uruguay, en Bluekiri dise�
 Aunque formamos parte de un grupo empresarial como es [Logitravel Group](https://logitravelgroup.com), que cuenta con una de las agencias de viajes en línea (OTA) más grandes de España, tenemos el tamaño y la cultura de una startup tecnológica.
 
 En el rol de desarrollador .Net, te integrarás en nuestro equipo de desarrollo de software .Net y colaborarás con ingenieros, arquitectos y administradores de software. Propondrás e implementarás soluciones técnicas para problemas complejos y optimizarás las soluciones ya existentes para nuestros clientes.
-Acerca de ti
+## Acerca de ti
 Te encanta resolver problemas. Ves los problemas como oportunidades para mejorar las cosas, el software como un medio para hacerlo y las personas que te rodean como fuentes de conocimiento y potencial.
 
 Tienes una gran empatía con los clientes. Al crear algo, te enfocas en comprender los problemas y necesidades de los clientes y luego traduces aquellas especificaciones de productos o servicios en código funcional y listo para la producción.
