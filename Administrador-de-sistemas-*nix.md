@@ -1,7 +1,7 @@
 Buscamos un administrador de sistemas *nix para colaborar en mantenimiento, soporte y desarrollo de
-nuestra tecnológica de contact center distribuido.
+nuestra plataforma tecnológica de contact center distribuido.
 
-Los principales componentes de la plataforma se basan en: FreeBSD, FreeSWITCH, PostgreSQL,
+Los principales componentes del sistema se basan en: FreeBSD, FreeSWITCH, PostgreSQL,
 NGINX, PHP, Python, LUA, Shell script y OpenVPN.
 
 No es necesario que el candidato tenga conocimientos de todas estas tecnologías, pero es indispensable
@@ -9,20 +9,20 @@ demostrar fluidez trabajando en terminales de texto, editando con VIM, analizand
 servicios.
 
 ## Conocimientos requeridos
-* UNIX Shell.
+* UNIX Shell
 * VIM
 * Fundamentos de comunicaciones IP
 * Administración de servicios
 * Monitorizar y detectar problemas en servidores
 * Desarrollar en algún lenguaje estructurado
-### Conocimientos que se valorarán
+
+## Conocimientos que se valorarán
 * BSD
 * SIP
 * SQL
 * PHP
 * Python
 * LUA
-
 
 ## Beneficios y ventajas
 Somos un grupo bien tratado, ¡con grandes beneficios! Si hay algo importante para ti que no está en esta lista, ¡habla con nosotros! :)
