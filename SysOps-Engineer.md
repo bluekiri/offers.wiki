@@ -12,7 +12,7 @@ Under the direction of the Bluekiri SysOps Engineer Team Leader, the SysOps Engi
 * Knowledge of the internals of this operating systems is a plus.
 * Some knowledge with system automation tools and service monitoring tools.
 * Are you skilled in python scripting? Even better!
-* Some knowledge about SQL databases
+* Some knowledge about SQL databases are really welcome.
 
 ### In this role you will
 * Maintenance of system monitoring tools like Zabbix and Prometheus.
